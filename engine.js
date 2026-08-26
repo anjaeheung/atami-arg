@@ -51,6 +51,7 @@ function bootGame() {
   document.getElementById("lightbox").addEventListener("click", closeLightbox);
   // URL로 특정 스레드부터 시작 (예: #thread3, #t3, #3) — 이전 스레드도 열린 상태로
   const startScene = getStartScene();
+  const startPage = getStartPage();
   if (startScene) {
     for (const th of STORY.board.threads) {
       state.unlockedScenes.add(th.to);
@@ -58,6 +59,11 @@ function bootGame() {
     }
     prefillBookmarks(startScene);   // 이전 스레드에서 모았을 북마크를 미리 채움
     openPage(startScene);
+  } else if (startPage) {
+    // 특정 페이지로 직행 (예: #hp_shinmanju) — 확인/QA용. 뒤로가기·북마크 위해 전부 해금
+    STORY.board.threads.forEach((th) => state.unlockedScenes.add(th.to));
+    state.returnTo = "board";
+    openPage(startPage);
   } else if (loadProgress()) {
     render();                       // 저장된 진행 복구 (새로고침해도 그대로)
   } else {
@@ -72,6 +78,15 @@ function getStartScene() {
     const h = (location.hash || "").replace("#", "").toLowerCase();
     const m = h.match(/^(?:thread|t)?(\d)$/);
     if (m) { const id = "thread" + m[1]; if (STORY.scenes.some((s) => s.id === id)) return id; }
+  } catch (e) {}
+  return null;
+}
+
+// #hp_shinmanju 처럼 페이지 id를 그대로 주면 그 페이지로 직행 (확인/QA용)
+function getStartPage() {
+  try {
+    const h = (location.hash || "").replace(/^#/, "").replace(/[?&].*$/, "");
+    if (h && STORY.pages[h]) return h;
   } catch (e) {}
   return null;
 }

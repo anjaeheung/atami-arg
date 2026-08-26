@@ -347,7 +347,7 @@ body{
 .secret-envwrap img{display:block;width:100%;height:auto;border-radius:4px;}
 /* 마크 부분에만 얹는 투명 클릭 영역 (힌트 없음) */
 .secret-mark{position:absolute;background:transparent;border:none;padding:0;cursor:default;}
-.secret-mark.clicked{background:rgba(255,255,255,.04);}
+.secret-mark.clicked{background:transparent;}   /* 클릭해도 아무 표시 없음(위치 노출 방지) */
 .secret-reveal{margin-top:16px;text-align:left;border-top:1px solid #e2d8ef;padding-top:8px;}
 .secret-reveal .news-masthead{font-size:22px;padding:8px 0 4px;border-bottom:3px solid var(--news-red);}
 .secret-reveal p{padding:0;}
@@ -356,7 +356,7 @@ body{
 .poster-secret{position:relative;display:block;max-width:100%;margin:8px 0;}
 .poster-secret img{display:block;width:100%;height:auto;border-radius:4px;}
 .poster-mark{position:absolute;background:transparent;border:none;padding:0;cursor:default;}
-.poster-mark.clicked{background:rgba(255,255,255,.03);}
+.poster-mark.clicked{background:transparent;}   /* 클릭해도 아무 표시 없음(위치 노출 방지) */
 
 /* 神事用饅頭 기록 — 검은 배경 숨겨진 페이지 */
 .record-page{background:#000;color:#e9e9e9;min-height:100vh;max-width:640px;margin:0 auto;padding:26px 18px 40px;text-align:left;box-sizing:border-box;}

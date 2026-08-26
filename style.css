@@ -346,7 +346,7 @@ body{
 .secret-envwrap{position:relative;display:inline-block;max-width:420px;width:100%;margin:14px 0;}
 .secret-envwrap img{display:block;width:100%;height:auto;border-radius:4px;}
 /* 마크 부분에만 얹는 투명 클릭 영역 (힌트 없음) */
-.secret-mark{position:absolute;background:transparent;border:none;padding:0;cursor:pointer;}
+.secret-mark{position:absolute;background:transparent;border:none;padding:0;cursor:default;}
 .secret-mark.clicked{background:rgba(255,255,255,.04);}
 .secret-reveal{margin-top:16px;text-align:left;border-top:1px solid #e2d8ef;padding-top:8px;}
 .secret-reveal .news-masthead{font-size:22px;padding:8px 0 4px;border-bottom:3px solid var(--news-red);}
@@ -355,7 +355,7 @@ body{
 /* 신만주 포스터 숨겨진 클릭 영역(여자아이 쇄골의 문양) */
 .poster-secret{position:relative;display:block;max-width:100%;margin:8px 0;}
 .poster-secret img{display:block;width:100%;height:auto;border-radius:4px;}
-.poster-mark{position:absolute;background:transparent;border:none;padding:0;cursor:pointer;}
+.poster-mark{position:absolute;background:transparent;border:none;padding:0;cursor:default;}
 .poster-mark.clicked{background:rgba(255,255,255,.03);}
 
 /* 神事用饅頭 기록 — 검은 배경 숨겨진 페이지 */

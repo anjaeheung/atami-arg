@@ -669,6 +669,7 @@ function renderSecret(p, pageId) {
         ${s.revealImage
           ? `<div class="secret-reveal-img"><img src="${s.revealImage}" alt="" onerror="this.parentNode.classList.add('img-missing')"></div>`
           : `<div class="news-masthead">${esc(s.revealTitle)}</div>${(s.revealBody || []).map((l) => `<p>${esc(l)}</p>`).join("")}`}
+        ${s.revealLines ? `<div class="secret-reveal-tr">${s.revealLines.map((l) => l === "" ? `<div class="intro-gap"></div>` : `<p>${esc(l)}</p>`).join("")}</div>` : ""}
       </div>
     </div>`;
 }

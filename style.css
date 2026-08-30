@@ -351,6 +351,10 @@ body{
 .secret-reveal{margin-top:16px;text-align:left;border-top:1px solid #e2d8ef;padding-top:8px;}
 .secret-reveal .news-masthead{font-size:22px;padding:8px 0 4px;border-bottom:3px solid var(--news-red);}
 .secret-reveal p{padding:0;}
+/* 통이미지 아래 한국어 번역 */
+.secret-reveal-tr{margin-top:12px;padding-top:10px;border-top:1px dashed #cfc3e2;}
+.secret-reveal-tr p{margin:.3em 0;color:#555;font-size:13.5px;line-height:1.7;}
+.secret-reveal-tr p:first-child{color:#9a8bbd;font-size:12px;letter-spacing:.03em;}
 
 /* 신만주 포스터 숨겨진 클릭 영역(여자아이 쇄골의 문양) */
 .poster-secret{position:relative;display:block;max-width:100%;margin:8px 0;}
